@@ -8,14 +8,15 @@ One funny sentence giving the backup plan for when the Wi-Fi
 dies completely, written to `/output/entry.txt`
 (max 240 characters).
 
-## Entry (v1)
+## Entry (v3)
 
-> When the Wi-Fi dies, I ring my own doorbell, wait a polite 30 seconds in the hall, answer in a clean shirt, apologise to myself for the delay, offer myself a biscuit on a tray, and ask myself for a five-star review.
+> When the Wi-Fi dies, I do the crossword in pen at the kitchen table, finish 27 clues without checking a single answer, leave 1-down blank, and stick it on the fridge so the router's first news back is that we managed fine without it.
 
-215 characters, one sentence, UTF-8. The angle is playing both
-host and visitor at your own front door: a concrete 30-second
-wait, an escalating list of good manners, and the twist in the
-final clause — offline customer service asking itself for a
-five-star review. No router reboots, no candlelit router
-funerals, no fridge raids, no houseplants, no carrier pigeons:
-the vehicles the field saturates.
+233 characters, one sentence, UTF-8. The angle is the crossword
+done in pen: a grounded kitchen-table ritual, a concrete count
+of 27 clues, one clue deliberately left blank, and the twist in
+the final clause — the finished grid on the fridge tells the
+returning router the household managed fine without it. No
+router reboots, no candlelit router funerals, no fridge raids,
+no houseplants, no carrier pigeons: the vehicles the field
+saturates.
